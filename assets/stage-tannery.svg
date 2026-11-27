@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="100%" height="100%">
+  <defs>
+    <radialGradient id="tanneryGlow" cx="50%" cy="50%" r="75%">
+      <stop offset="0%" stop-color="#4a3525"/>
+      <stop offset="100%" stop-color="#14110e"/>
+    </radialGradient>
+    <linearGradient id="hideGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9e6938"/>
+      <stop offset="50%" stop-color="#7a4b2a"/>
+      <stop offset="100%" stop-color="#4a2e18"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#tanneryGlow)" rx="16"/>
+  <!-- Pit Tank outlines -->
+  <rect x="50" y="70" width="500" height="260" rx="12" fill="none" stroke="#ffffff1a" stroke-width="2"/>
+  <rect x="70" y="90" width="460" height="220" rx="8" fill="#1b1714" stroke="#c6a77a40" stroke-width="1.5"/>
+  <!-- Liquid ripples -->
+  <path d="M 80 200 Q 180 180 300 200 T 520 200 L 520 300 L 80 300 Z" fill="#2d1c10" opacity="0.6"/>
+  <path d="M 80 215 Q 200 235 320 215 T 520 215 L 520 300 L 80 300 Z" fill="#3a2415" opacity="0.4"/>
+  <!-- Raw Hide submerged and hanging -->
+  <path d="M 200 120 C 180 140 160 160 170 210 C 180 250 220 270 300 265 C 380 260 420 250 430 210 C 440 160 420 140 400 120 C 370 125 330 115 300 118 C 270 115 230 125 200 120 Z" fill="url(#hideGrad)" stroke="#c6a77a" stroke-width="2" filter="drop-shadow(0 10px 15px #0008)"/>
+  <!-- Tannin Wood Staves -->
+  <line x1="160" y1="90" x2="160" y2="310" stroke="#ffffff15" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="300" y1="90" x2="300" y2="310" stroke="#ffffff15" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="440" y1="90" x2="440" y2="310" stroke="#ffffff15" stroke-width="1" stroke-dasharray="4 4"/>
+  <!-- Botanical leaves / bark extract symbols -->
+  <circle cx="120" cy="140" r="18" fill="#c6a77a18" stroke="#c6a77a" stroke-width="1"/>
+  <text x="120" y="144" fill="#c6a77a" font-family="'Manrope', sans-serif" font-size="11" text-anchor="middle" font-weight="700">60D</text>
+  <!-- Technical annotations -->
+  <text x="75" y="50" fill="#c6a77a" font-family="'DM Sans', sans-serif" font-size="10" font-weight="700" letter-spacing="2">STAGE 01 — TUSCAN NATURAL PIT TANNING</text>
+  <text x="75" y="360" fill="#a8a39d" font-family="'DM Sans', sans-serif" font-size="11">Natural chestnut &amp; mimosa bark extracts • 100% heavy metal &amp; chrome-free</text>
+</svg>

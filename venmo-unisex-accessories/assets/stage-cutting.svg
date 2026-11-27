@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="100%" height="100%">
+  <defs>
+    <radialGradient id="cutGlow" cx="50%" cy="50%" r="75%">
+      <stop offset="0%" stop-color="#322a24"/>
+      <stop offset="100%" stop-color="#11100e"/>
+    </radialGradient>
+    <linearGradient id="bladeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="50%" stop-color="#d0d5d9"/>
+      <stop offset="100%" stop-color="#8a9299"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#cutGlow)" rx="16"/>
+  <!-- Cutting Mat Grid -->
+  <g stroke="#ffffff10" stroke-width="1">
+    <line x1="60" y1="100" x2="540" y2="100"/>
+    <line x1="60" y1="160" x2="540" y2="160"/>
+    <line x1="60" y1="220" x2="540" y2="220"/>
+    <line x1="60" y1="280" x2="540" y2="280"/>
+    <line x1="120" y1="70" x2="120" y2="330"/>
+    <line x1="200" y1="70" x2="200" y2="330"/>
+    <line x1="280" y1="70" x2="280" y2="330"/>
+    <line x1="360" y1="70" x2="360" y2="330"/>
+    <line x1="440" y1="70" x2="440" y2="330"/>
+    <line x1="520" y1="70" x2="520" y2="330"/>
+  </g>
+  <!-- Full Hide Contour -->
+  <path d="M 90 200 C 90 130 150 90 250 90 C 350 90 480 120 500 190 C 510 240 450 300 320 310 C 180 320 90 270 90 200 Z" fill="#422e20" stroke="#c6a77a40" stroke-width="1.5" opacity="0.6"/>
+  <!-- Spine Center Cut Path (Zero stretch bend) -->
+  <line x1="110" y1="200" x2="480" y2="200" stroke="#c6a77a" stroke-width="2.5" stroke-dasharray="8 6"/>
+  <!-- Master Belt Strap being sliced -->
+  <rect x="130" y="180" width="340" height="40" rx="4" fill="#6d472b" stroke="#c6a77a" stroke-width="1.5" filter="drop-shadow(0 8px 16px #0009)"/>
+  <!-- Steel Clicker / Japanese Skiving Round Knife -->
+  <g transform="translate(380, 120) rotate(-25)">
+    <!-- Wooden handle -->
+    <rect x="-10" y="-80" width="20" height="75" rx="5" fill="#2d1c10" stroke="#c6a77a50" stroke-width="1"/>
+    <rect x="-12" y="-9" width="24" height="10" rx="2" fill="#c6a77a"/>
+    <!-- Crescent Blade -->
+    <path d="M -25 0 C -25 40 25 40 25 0 Z" fill="url(#bladeGrad)" stroke="#fff" stroke-width="1.5"/>
+  </g>
+  <!-- Technical annotations -->
+  <text x="60" y="50" fill="#c6a77a" font-family="'DM Sans', sans-serif" font-size="10" font-weight="700" letter-spacing="2">STAGE 02 — SPINE-ALIGNED PATTERN CUTTING</text>
+  <text x="60" y="360" fill="#a8a39d" font-family="'DM Sans', sans-serif" font-size="11">Parallel to spine backbone • Zero flank elongation • High-density collagen fibers</text>
+</svg>

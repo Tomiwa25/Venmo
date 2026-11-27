@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="100%" height="100%">
+  <defs>
+    <radialGradient id="stitchGlow" cx="50%" cy="50%" r="75%">
+      <stop offset="0%" stop-color="#302822"/>
+      <stop offset="100%" stop-color="#0e0d0c"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#stitchGlow)" rx="16"/>
+  <!-- Leather layer clamped in wooden stitching pony -->
+  <g transform="translate(60, 110)">
+    <!-- Wooden pony jaws -->
+    <path d="M 40 40 L 80 40 L 80 180 L 40 180 Z" fill="#2d1c10" stroke="#c6a77a40" stroke-width="1.5"/>
+    <path d="M 400 40 L 440 40 L 440 180 L 400 180 Z" fill="#2d1c10" stroke="#c6a77a40" stroke-width="1.5"/>
+    <!-- Leather layered strap in jaws -->
+    <rect x="80" y="70" width="320" height="80" rx="6" fill="#1b1714" stroke="#4a3525" stroke-width="2"/>
+    <rect x="90" y="80" width="300" height="60" rx="4" fill="#38271f" stroke="#c6a77a30" stroke-width="1"/>
+    <!-- Pricking Iron Holes / Diamond Awl Slits -->
+    <!-- French Pricking Iron angled at 45 deg -->
+    <g stroke="#c6a77a" stroke-width="3" stroke-linecap="round">
+      <line x1="120" y1="105" x2="135" y2="115"/>
+      <line x1="150" y1="105" x2="165" y2="115"/>
+      <line x1="180" y1="105" x2="195" y2="115"/>
+      <line x1="210" y1="105" x2="225" y2="115"/>
+      <line x1="240" y1="105" x2="255" y2="115"/>
+      <line x1="270" y1="105" x2="285" y2="115"/>
+      <line x1="300" y1="105" x2="315" y2="115"/>
+      <line x1="330" y1="105" x2="345" y2="115"/>
+      <line x1="360" y1="105" x2="375" y2="115"/>
+    </g>
+    <!-- Two Saddler's Needles Crossing -->
+    <!-- Needle 1 -->
+    <g transform="translate(245, 75) rotate(35)">
+      <rect x="-1" y="-45" width="2" height="70" fill="#fff" rx="1"/>
+      <circle cx="0" cy="-42" r="1.5" fill="#111"/>
+      <!-- Thread looping through eye -->
+      <path d="M 0 -42 C -15 -60 10 -80 0 -100" stroke="#f5f3ee" stroke-width="2" fill="none"/>
+    </g>
+    <!-- Needle 2 -->
+    <g transform="translate(265, 145) rotate(-35)">
+      <rect x="-1" y="-25" width="2" height="70" fill="#fff" rx="1"/>
+      <circle cx="0" cy="42" r="1.5" fill="#111"/>
+      <!-- Thread looping through eye -->
+      <path d="M 0 42 C 15 60 -10 80 0 100" stroke="#c6a77a" stroke-width="2" fill="none"/>
+    </g>
+  </g>
+  <!-- Technical annotations -->
+  <text x="60" y="50" fill="#c6a77a" font-family="'DM Sans', sans-serif" font-size="10" font-weight="700" letter-spacing="2">STAGE 04 — TWO-NEEDLE HAND SADDLE STITCHING</text>
+  <text x="60" y="360" fill="#a8a39d" font-family="'DM Sans', sans-serif" font-size="11">Wax-dressed French linen thread • Interlocking knot per stitch • Cannot unravel if cut</text>
+</svg>

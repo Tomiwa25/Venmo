@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="100%" height="100%">
+  <defs>
+    <radialGradient id="finGlow" cx="50%" cy="50%" r="75%">
+      <stop offset="0%" stop-color="#3d2f25"/>
+      <stop offset="100%" stop-color="#0e0d0c"/>
+    </radialGradient>
+    <linearGradient id="beltBody" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1c1917"/>
+      <stop offset="50%" stop-color="#0b0b0b"/>
+      <stop offset="100%" stop-color="#241e1b"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#finGlow)" rx="16"/>
+  <!-- Coiled Finished Belt with Champagne Buckle and Wallet beside it -->
+  <g transform="translate(140, 190)">
+    <!-- Shadow -->
+    <ellipse cx="60" cy="50" rx="160" ry="25" fill="#00000088" filter="blur(10px)"/>
+    <!-- Belt Coil -->
+    <path d="M -80 0 C -80 -70 80 -70 140 -20 C 180 15 170 60 120 70 C 60 80 -40 70 -70 30" fill="none" stroke="url(#beltBody)" stroke-width="36" stroke-linecap="round"/>
+    <path d="M -80 0 C -80 -70 80 -70 140 -20 C 180 15 170 60 120 70 C 60 80 -40 70 -70 30" fill="none" stroke="#c6a77a40" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <!-- Buckle in front -->
+    <rect x="-105" y="-20" width="36" height="48" rx="8" fill="none" stroke="#c6a77a" stroke-width="5" filter="drop-shadow(0 4px 10px #000)"/>
+    <rect x="-95" y="0" width="22" height="6" rx="2" fill="#c6a77a"/>
+    <!-- Wax sheen highlight -->
+    <circle cx="80" cy="-35" r="4" fill="#ffffff88" filter="blur(1px)"/>
+  </g>
+  <!-- Artisan Seal & Serial Stamp -->
+  <g transform="translate(390, 130)">
+    <rect x="0" y="0" width="140" height="110" rx="10" fill="#ffffff0c" stroke="#c6a77a50" stroke-width="1.5"/>
+    <text x="70" y="28" fill="#c6a77a" font-family="'Manrope', sans-serif" font-size="10" font-weight="800" text-anchor="middle" letter-spacing="1.5">VENMO ATELIER</text>
+    <text x="70" y="48" fill="#f5f3ee" font-family="'DM Sans', sans-serif" font-size="13" font-weight="700" text-anchor="middle">SERIAL #VN-0894</text>
+    <line x1="20" y1="58" x2="120" y2="58" stroke="#ffffff1a"/>
+    <text x="70" y="76" fill="#a8a39d" font-family="'DM Sans', sans-serif" font-size="9" text-anchor="middle">ORGANIC BEESWAX SEAL</text>
+    <text x="70" y="94" fill="#c6a77a" font-family="'DM Sans', sans-serif" font-size="9" text-anchor="middle">PASSED FINAL INSPECTION</text>
+  </g>
+  <!-- Technical annotations -->
+  <text x="60" y="50" fill="#c6a77a" font-family="'DM Sans', sans-serif" font-size="10" font-weight="700" letter-spacing="2">STAGE 05 — THE COMPLETED OBJECT &amp; LIFETIME SEAL</text>
+  <text x="60" y="360" fill="#a8a39d" font-family="'DM Sans', sans-serif" font-size="11">Hand-conditioned with natural beeswax • Numbered certificate of origin • Registered lifetime guarantee</text>
+</svg>
