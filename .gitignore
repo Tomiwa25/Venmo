@@ -1,0 +1,17 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Python / Scratch Processing
+__pycache__/
+*.py[cod]
+raw_uploads/
+video_frames/
+
+# Logs & Dependencies
+*.log
+node_modules/
+.env
