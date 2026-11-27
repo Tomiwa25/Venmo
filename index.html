@@ -1,0 +1,597 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0b0b">
+  <meta name="description" content="VENMO — The Art of Everyday Luxury. Handcrafted unisex leather belts and wallets with bespoke customization and transparent raw-to-finished provenance.">
+  <title>VENMO — The Art of Everyday Luxury | Handcrafted Unisex Belts &amp; Wallets</title>
+
+  <!-- Typography Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css?v=3">
+
+  <!-- Resilient Script Loading -->
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.17/dist/lenis.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.7/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.7/ScrollTrigger.min.js" defer></script>
+  <script src="script.js?v=3" defer></script>
+</head>
+<body>
+  <!-- Accessible Skip Link -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Floating Pill Navbar -->
+  <header class="site-header">
+    <nav class="nav-pill" aria-label="Primary navigation">
+      <a href="#top" class="nav-logo" aria-label="VENMO home">
+        VENMO<span class="reg">®</span>
+      </a>
+      
+      <div class="nav-links" id="nav-links">
+        <a href="#collections">Collections</a>
+        <a href="#bespoke">Bespoke Studio <span class="nav-badge-pill">Craft</span></a>
+        <a href="#provenance">Provenance <span class="nav-badge-pill">Reverse</span></a>
+        <a href="#products">Shop</a>
+        <a href="#longevity">Patina &amp; Fit</a>
+        <a href="#philosophy">Our Story</a>
+        <a href="#details">The Details</a>
+      </div>
+
+      <div class="nav-actions">
+        <button class="cart-trigger" id="cart-trigger-btn" type="button" aria-label="Open shopping bag" aria-haspopup="dialog">
+          Bag <span id="cart-count">0</span>
+        </button>
+        <a class="nav-cta" href="#bespoke">Bespoke Studio ↗</a>
+        <button class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-links" type="button">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Obsidian Hero Section -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-shine" aria-hidden="true"></div>
+      
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-rule"></span> VENMO / SIGNATURE ESSENTIALS</p>
+        <h1 id="hero-title">
+          THE ART OF<br>
+          <em>EVERYDAY</em><br>
+          LUXURY<span class="dot">.</span>
+        </h1>
+        <p class="hero-description">
+          Belts that define your silhouette. Wallets engineered to endure. Unisex essentials handcrafted from traceable Italian vegetable-tanned hides.
+        </p>
+        <div class="hero-actions">
+          <a class="button-gold" href="#bespoke">Create Bespoke Piece ↗</a>
+          <a class="link-underline" href="#provenance">Explore Provenance <span>↗</span></a>
+        </div>
+      </div>
+
+      <div class="hero-product" aria-hidden="true">
+        <img src="assets/hero-sculptural.jpg" alt="VENMO handcrafted leather belt and wallet set" fetchpriority="high">
+      </div>
+
+      <a class="hero-feature" href="#bespoke" aria-label="Configure bespoke wallet">
+        <img src="assets/products/wallet-tan-snap.jpg" alt="Handcrafted Tan leather wallet">
+        <span>
+          <small>ATELIER / 001</small>
+          <strong>Bespoke Studio</strong>
+          <span class="text-arrow">Customize leather &amp; finish ↗</span>
+        </span>
+      </a>
+
+      <div class="hero-bottom">
+        <span>HANDCRAFTED UNISEX LEATHER GOODS<br>REVERSE TRACEABILITY TO RAW TUSCAN SOURCING</span>
+        <span>SCROLL TO EXPLORE THE ATELIER ↓</span>
+      </div>
+
+      <div class="hero-watermark" aria-hidden="true">VENMO</div>
+    </section>
+
+    <!-- Collections Split -->
+    <section class="collections section-wrap" id="collections" aria-labelledby="collections-title">
+      <div class="collection-intro reveal">
+        <p class="eyebrow dark"><span class="eyebrow-rule"></span> THE COLLECTIONS / 01—02</p>
+        <h2 id="collections-title">SMALL DETAILS.<br><em>LASTING</em> IMPACT.</h2>
+        <p>Two essential everyday objects. A single unyielding philosophy of craft. Explore our gender-neutral edit of hand-stitched belts and minimalist wallets.</p>
+        <a class="button-dark" href="#products">Explore All Pieces ↗</a>
+      </div>
+
+      <div class="collection-cards">
+        <a class="collection-card card-belt reveal" href="#products" data-filter-link="belt" aria-label="View Belts collection">
+          <img src="assets/products/belt-black-nickel.jpg" alt="Handcrafted black leather belt with brushed palladium buckle" loading="lazy">
+          <div class="card-overlay">
+            <span>01 / THE COLLECTION</span>
+            <h3>BELTS</h3>
+            <span class="circle-arrow" aria-hidden="true">↗</span>
+          </div>
+        </a>
+
+        <a class="collection-card card-wallet reveal" href="#products" data-filter-link="wallet" aria-label="View Wallets collection">
+          <img src="assets/products/wallet-tan-snap.jpg" alt="Handcrafted tan leather wallet with snap closure" loading="lazy">
+          <div class="card-overlay">
+            <span>02 / THE COLLECTION</span>
+            <h3>WALLETS</h3>
+            <span class="circle-arrow" aria-hidden="true">↗</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- FEATURE 1: BESPOKE LEATHER STUDIO (CUSTOMIZER) -->
+    <section class="bespoke-section section-wrap" id="bespoke" aria-labelledby="bespoke-title">
+      <div class="bespoke-header reveal">
+        <p class="eyebrow"><span class="eyebrow-rule"></span> BESPOKE ATELIER / MADE TO ORDER</p>
+        <h2 id="bespoke-title">CRAFTED FOR<br><em>THE INDIVIDUAL.</em></h2>
+        <p style="color: #b0aba3; max-width: 580px; font-size: 14px; line-height: 1.8;">
+          Configure your bespoke leather piece. Select from premier European tannery hides, tactile hardware, traditional saddle stitch hues, and bespoke monogram debossing.
+        </p>
+      </div>
+
+      <div class="bespoke-layout">
+        <!-- Live Atelier Vector Visualizer -->
+        <div class="bespoke-visualizer reveal" aria-live="polite">
+          <div class="visualizer-stage" id="visualizer-stage">
+            <div class="preview-svg-container" id="preview-svg-container">
+              <!-- Live Dynamic SVG Injected via JS -->
+            </div>
+          </div>
+          <div class="visualizer-specs">
+            <div class="spec-item">
+              <span>Leather Temper</span>
+              <strong id="spec-leather">Italian Buttero (Full-Grain)</strong>
+            </div>
+            <div class="spec-item">
+              <span>Hardware Alloy</span>
+              <strong id="spec-hardware">Brushed Palladium Silver</strong>
+            </div>
+            <div class="spec-item">
+              <span>Saddle Stitch</span>
+              <strong id="spec-stitch">Tone-on-Tone (8 SPI)</strong>
+            </div>
+          </div>
+        </div>
+
+        <!-- Customizer Controls -->
+        <div class="bespoke-controls reveal">
+          <!-- 1. Product Type Selector -->
+          <div class="control-group">
+            <div class="control-title">
+              <span>1. Item Silhouette</span>
+              <small>Unisex Design</small>
+            </div>
+            <div class="segmented-pill" role="radiogroup" aria-label="Select item type">
+              <button type="button" class="type-btn active" data-type="belt" role="radio" aria-checked="true">Custom Belt</button>
+              <button type="button" class="type-btn" data-type="wallet" role="radio" aria-checked="false">Custom Wallet</button>
+            </div>
+          </div>
+
+          <!-- 2. Leather Material & Tannery -->
+          <div class="control-group">
+            <div class="control-title">
+              <span>2. Leather Provenance &amp; Tannery</span>
+              <small id="material-subhead">Certified European Steer</small>
+            </div>
+            <div class="material-grid" role="radiogroup" aria-label="Select leather material">
+              <button type="button" class="material-card active" data-material="buttero" role="radio" aria-checked="true">
+                <strong>Italian Buttero Full-Grain</strong>
+                <p>Tuscan veg-tan from Conceria Walpier. Smooth grain, firm temper, rich patina.</p>
+              </button>
+              <button type="button" class="material-card" data-material="bridle" role="radio" aria-checked="false">
+                <strong>English Bridle Leather</strong>
+                <p>Sedgwick equestrian grade. Wax-dressed, dense fibers, weather resistant.</p>
+              </button>
+              <button type="button" class="material-card" data-material="chevre" role="radio" aria-checked="false">
+                <strong>French Chèvre Sully</strong>
+                <p>Alran goatskin. Distinct pebble grain, lightweight, incredibly supple hand feel.</p>
+              </button>
+              <button type="button" class="material-card" data-material="pueblo" role="radio" aria-checked="false">
+                <strong>Badalassi Carlo Pueblo</strong>
+                <p>Rustic matte grain with velvety tactile nap that darkens into a deep vintage gloss.</p>
+              </button>
+            </div>
+          </div>
+
+          <!-- 3. Leather Color Palette -->
+          <div class="control-group">
+            <div class="control-title">
+              <span>3. Leather Dye Hue</span>
+              <span id="color-name-label" style="color: var(--gold); font-size: 11px;">Obsidian Noir</span>
+            </div>
+            <div class="swatch-row" role="radiogroup" aria-label="Select leather color">
+              <button type="button" class="swatch-btn active" data-color="#0b0b0b" data-color-name="Obsidian Noir" role="radio" aria-checked="true" aria-label="Obsidian Noir">
+                <span style="background: #0b0b0b;"></span>
+              </button>
+              <button type="button" class="swatch-btn" data-color="#38271f" data-color-name="Espresso Roast" role="radio" aria-checked="false" aria-label="Espresso Roast">
+                <span style="background: #38271f;"></span>
+              </button>
+              <button type="button" class="swatch-btn" data-color="#7a4b2a" data-color-name="Cognac Chestnut" role="radio" aria-checked="false" aria-label="Cognac Chestnut">
+                <span style="background: #7a4b2a;"></span>
+              </button>
+              <button type="button" class="swatch-btn" data-color="#9e6938" data-color-name="Saddle Tan" role="radio" aria-checked="false" aria-label="Saddle Tan">
+                <span style="background: #9e6938;"></span>
+              </button>
+              <button type="button" class="swatch-btn" data-color="#253529" data-color-name="Forest Pine" role="radio" aria-checked="false" aria-label="Forest Pine">
+                <span style="background: #253529;"></span>
+              </button>
+            </div>
+          </div>
+
+          <!-- 4. Hardware / Buckle Finish -->
+          <div class="control-group">
+            <div class="control-title">
+              <span>4. Hardware Accent &amp; Buckle</span>
+              <small>Solid Brass Core</small>
+            </div>
+            <div class="option-chips" role="radiogroup" aria-label="Select hardware finish">
+              <button type="button" class="option-chip active" data-hardware="palladium" role="radio" aria-checked="true">Brushed Palladium</button>
+              <button type="button" class="option-chip" data-hardware="gold" role="radio" aria-checked="false">Champagne Gold</button>
+              <button type="button" class="option-chip" data-hardware="gunmetal" role="radio" aria-checked="false">Matte Gunmetal</button>
+              <button type="button" class="option-chip" data-hardware="brass" role="radio" aria-checked="false">Antique Brass</button>
+            </div>
+          </div>
+
+          <!-- 5. Stitching & Thread Finish -->
+          <div class="control-group">
+            <div class="control-title">
+              <span>5. Saddle Stitch &amp; Edge</span>
+              <small>Waxed French Linen</small>
+            </div>
+            <div class="option-chips" role="radiogroup" aria-label="Select stitch style">
+              <button type="button" class="option-chip active" data-stitch="tone" role="radio" aria-checked="true">Tone-on-Tone</button>
+              <button type="button" class="option-chip" data-stitch="ecru" role="radio" aria-checked="false">French Ecru Linen</button>
+              <button type="button" class="option-chip" data-stitch="gold" role="radio" aria-checked="false">Champagne Gold Thread</button>
+              <button type="button" class="option-chip" data-stitch="charcoal" role="radio" aria-checked="false">Charcoal Stitch</button>
+            </div>
+          </div>
+
+          <!-- 6. Monogramming & Foil Stamping -->
+          <div class="control-group">
+            <div class="control-title">
+              <span>6. Bespoke Monogramming</span>
+              <small>Up to 4 Initials</small>
+            </div>
+            <div class="monogram-box">
+              <input type="text" id="monogram-input" class="monogram-input" maxlength="4" placeholder="V.M" aria-label="Enter initials for monogramming">
+              <div class="option-chips" role="radiogroup" aria-label="Select monogram foil finish">
+                <button type="button" class="option-chip active" data-foil="blind" role="radio" aria-checked="true">Blind Deboss</button>
+                <button type="button" class="option-chip" data-foil="gold" role="radio" aria-checked="false">Gold Foil</button>
+                <button type="button" class="option-chip" data-foil="silver" role="radio" aria-checked="false">Silver Foil</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 7. Sizing / Silhouette Profile -->
+          <div class="control-group" id="size-control-group">
+            <div class="control-title">
+              <span>7. Size Specification</span>
+              <small id="size-hint">5-Hole Precision Spacing</small>
+            </div>
+            <div class="option-chips" id="size-options-container" role="radiogroup" aria-label="Select size">
+              <!-- Dynamically populated based on Belt vs Wallet -->
+            </div>
+          </div>
+
+          <!-- Bespoke Action Footer -->
+          <div class="bespoke-footer">
+            <div class="bespoke-price-box">
+              <span>Bespoke Total</span>
+              <strong id="bespoke-price">₦32,000</strong>
+            </div>
+            <button type="button" class="add-bespoke-btn" id="add-bespoke-btn">
+              Add Bespoke Piece to Bag <span>↗</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURE 2: REVERSE CRAFT PROVENANCE JOURNEY -->
+    <section class="provenance-section section-wrap" id="provenance" aria-labelledby="provenance-title">
+      <div class="craft-header reveal">
+        <div>
+          <p class="eyebrow dark"><span class="eyebrow-rule"></span> RADICAL TRANSPARENCY / ATELIER PROVENANCE</p>
+          <h2 id="provenance-title">FROM FINISHED OBJECT<br><em>TO RAW SOURCING.</em></h2>
+        </div>
+        
+        <!-- Bidirectional Toggle -->
+        <div class="direction-toggle" role="group" aria-label="Provenance journey direction">
+          <button type="button" class="direction-btn active" data-dir="reverse" aria-pressed="true">
+            Reverse Deconstruction (5 → 1)
+          </button>
+          <button type="button" class="direction-btn" data-dir="forward" aria-pressed="false">
+            Atelier Process (1 → 5)
+          </button>
+        </div>
+      </div>
+
+      <!-- Interactive Stepper -->
+      <div class="provenance-stepper reveal" role="navigation" aria-label="Craft stages">
+        <div class="stepper-track" aria-hidden="true">
+          <div class="stepper-progress" id="stepper-progress"></div>
+        </div>
+        <button type="button" class="step-node active" data-step="5" aria-label="Stage 5: The Finished Form"><span>5</span> The Finished Form</button>
+        <button type="button" class="step-node" data-step="4" aria-label="Stage 4: Clean Edge Release"><span>4</span> Clean Edge Release</button>
+        <button type="button" class="step-node" data-step="3" aria-label="Stage 3: The Mallet Strike"><span>3</span> The Mallet Strike</button>
+        <button type="button" class="step-node" data-step="2" aria-label="Stage 2: Precision Tool Alignment"><span>2</span> Tool Alignment</button>
+        <button type="button" class="step-node" data-step="1" aria-label="Stage 1: Raw Leather Sourcing"><span>1</span> Raw Sourcing</button>
+      </div>
+
+      <!-- Dynamic Stage Content Card (Bold Full-Section Visual) -->
+      <div class="provenance-card reveal" id="provenance-card" aria-live="polite">
+        <div class="stage-media">
+          <img src="assets/craft-01-raw-blank.webp" id="stage-img" alt="Stage 5: The Finished Handcrafted Leather Belt" loading="lazy">
+          <span class="stage-badge" id="stage-badge">STAGE 05 / 05</span>
+        </div>
+
+        <div class="stage-narrative">
+          <div class="stage-number-watermark" id="stage-watermark" aria-hidden="true">05</div>
+          <div class="stage-narrative-top">
+            <p class="eyebrow"><span class="eyebrow-rule"></span> <span id="stage-subtitle">THE COMPLETED PIECE</span></p>
+            <h3 id="stage-headline">The Hand-Finished Form &amp; Polished Contours</h3>
+            <p id="stage-body">
+              The completed belt strap is hand-rolled and inspected under directional raking light. Edges have been beveled, hand-burnished with natural tokonole, and sealed with organic beeswax, achieving a warm, supple temper that will soften and develop an irreplaceable patina over decades of daily presence.
+            </p>
+            <div class="provenance-metric" id="stage-metric">
+              <strong>Atelier Benchmark:</strong> Natural Organic Beeswax Seal • Mirror-Burnished Edge
+            </div>
+          </div>
+
+          <div class="stage-nav-buttons">
+            <button type="button" class="stage-nav-btn" id="stage-prev-btn" aria-label="Previous craft stage">
+              ← Previous Stage
+            </button>
+            <button type="button" class="stage-nav-btn" id="stage-next-btn" aria-label="Next craft stage">
+              Next Stage →
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCTS CATALOG -->
+    <section class="products section-wrap" id="products" aria-labelledby="products-title">
+      <div class="section-heading reveal">
+        <div>
+          <p class="eyebrow dark"><span class="eyebrow-rule"></span> AN EDIT OF ESSENTIALS</p>
+          <h2 id="products-title">THE <em>OBJECTS.</em></h2>
+        </div>
+        <p>Purposeful forms for everyday presence. Handcrafted from certified European vegetable-tanned hides.</p>
+      </div>
+
+      <div class="filter-row" role="group" aria-label="Filter products">
+        <button class="filter active" data-filter="all" aria-pressed="true">All pieces</button>
+        <button class="filter" data-filter="belt" aria-pressed="false">Belts</button>
+        <button class="filter" data-filter="wallet" aria-pressed="false">Wallets</button>
+      </div>
+
+      <div class="product-grid" id="product-grid">
+        <!-- Products dynamically rendered by script.js with Quick View and Bag buttons -->
+      </div>
+    </section>
+
+    <!-- FEATURE 3: SOURCED LUXURY FEATURES (PATINA & SIZING LABORATORY) -->
+    <section class="laboratory-section section-wrap" id="longevity" aria-labelledby="lab-title">
+      <div class="reveal" style="margin-bottom: 40px;">
+        <p class="eyebrow dark"><span class="eyebrow-rule"></span> LONGEVITY LABORATORY</p>
+        <h2 id="lab-title" style="font: 800 clamp(40px, 5.5vw, 90px)/1 'Manrope'; letter-spacing: -0.07em; margin: 18px 0 0;">
+          ENGINEERED TO <em>AGE.</em>
+        </h2>
+      </div>
+
+      <div class="laboratory-grid">
+        <!-- Patina Simulator Card -->
+        <div class="lab-card reveal">
+          <div>
+            <p class="eyebrow dark"><span class="eyebrow-rule"></span> INTERACTIVE PATINA SIMULATOR</p>
+            <h3>Watch Leather Ripen</h3>
+            <p>
+              Unlike chrome-tanned leather that degrades over time, Tuscan vegetable-tanned leather absorbs the oils from your hands and ambient sunlight, deepening in character year after year.
+            </p>
+          </div>
+
+          <div>
+            <div class="patina-visual" id="patina-visual">
+              <div class="patina-texture"></div>
+              <span class="patina-label" id="patina-label">Day 1: Fresh from Atelier</span>
+            </div>
+            <input type="range" id="patina-range" class="patina-range" min="0" max="3" step="1" value="0" aria-label="Patina aging timeline">
+            <div class="patina-ticks">
+              <span>Day 1</span>
+              <span>6 Months</span>
+              <span>2 Years</span>
+              <span>10 Years</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Precision Belt & Wallet Sizing Advisor -->
+        <div class="lab-card reveal">
+          <div>
+            <p class="eyebrow dark"><span class="eyebrow-rule"></span> PRECISION FIT ADVISOR</p>
+            <h3>The Perfect Fit Protocol</h3>
+            <p>
+              A properly sized belt should fasten comfortably at the center hole (3rd hole of 5), leaving an elegant tail and allowing 2 inches of adjustment in either direction.
+            </p>
+          </div>
+
+          <div class="sizing-tool">
+            <div class="sizing-input-row">
+              <label for="trouser-select" style="font-size: 11px; font-weight: 700; text-transform: uppercase;">Your Trouser / Waist Size:</label>
+              <select id="trouser-select" class="sizing-select">
+                <option value="28">28 inches</option>
+                <option value="30">30 inches</option>
+                <option value="32" selected>32 inches</option>
+                <option value="34">34 inches</option>
+                <option value="36">36 inches</option>
+                <option value="38">38 inches</option>
+                <option value="40">40 inches</option>
+                <option value="42">42 inches</option>
+              </select>
+            </div>
+
+            <div class="sizing-result">
+              <div>
+                <span style="font-size: 9px; letter-spacing: 0.12em; text-transform: uppercase; color: #aaa;">Recommended Belt Size</span>
+                <div style="font-size: 11px; color: #ddd;" id="sizing-explanation">Center hole calibrated for 32" waist</div>
+              </div>
+              <strong id="recommended-belt-size">34"</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BRAND MANIFESTO -->
+    <section class="manifesto section-wrap" id="philosophy" aria-labelledby="manifesto-title">
+      <p class="eyebrow dark center"><span class="eyebrow-rule"></span> THE VENMO PHILOSOPHY</p>
+      <h2 class="scrub-text" id="manifesto-title">
+        The things you carry say something about you. A considered belt. A refined wallet. Quiet details that speak with confidence, every single day.
+      </h2>
+      <div class="manifesto-grid">
+        <div class="campaign-card reveal">
+          <img src="assets/atelier-master.jpg" alt="VENMO leather artisans handcrafting belts in the workshop" loading="lazy">
+          <div class="campaign-caption">
+            <small>THE VENMO ATELIER</small>
+            <strong>Handcrafted with intention.<br>From our hands to yours.</strong>
+          </div>
+        </div>
+        <div class="atelier-card reveal">
+          <span>NOTES FROM THE STUDIO / 001</span>
+          <div class="atelier-monogram" aria-hidden="true">V<span>✳</span></div>
+          <p>Every belt is hand-cut from European steer bends and saddle-stitched by hand for lifelong strength.</p>
+          <a href="#bespoke" style="font-size: 10px; font-weight: 700; letter-spacing: 0.1em;">EXPLORE BESPOKE CREATIONS ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CRAFT DETAILS SECTION -->
+    <section class="details section-wrap" id="details" aria-labelledby="details-title">
+      <p class="eyebrow dark reveal"><span class="eyebrow-rule"></span> DESIGNED TO BE NOTICED UP CLOSE</p>
+      <h2 id="details-title" class="reveal">IT'S IN<br><em>THE DETAILS.</em></h2>
+      <div class="details-grid">
+        <div class="detail-lines">
+          <div class="detail-line reveal">
+            <span>01 / FORM</span>
+            <p>Architectural proportions and balanced weights that feel balanced and intentional from every angle.</p>
+          </div>
+          <div class="detail-line reveal">
+            <span>02 / FINISH</span>
+            <p>Solid brass hardware core, friction-burnished edges, and unyielding two-needle hand saddle stitching.</p>
+          </div>
+          <div class="detail-line reveal">
+            <span>03 / VERSATILITY</span>
+            <p>Designed for individual expression, with zero arbitrary gender partitions.</p>
+          </div>
+        </div>
+        <div class="detail-values">
+          <div class="detail-value reveal">
+            <strong>02</strong>
+            <span>CORE CATEGORIES (BELTS &amp; WALLETS)</span>
+          </div>
+          <div class="detail-value reveal">
+            <strong>60</strong>
+            <span>DAYS TUSCAN SLOW VEG PIT TANNING</span>
+          </div>
+          <div class="detail-value reveal">
+            <strong>∞</strong>
+            <span>WAYS TO MAKE IT YOURS</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLOSING CTA -->
+    <section class="closing" aria-labelledby="closing-title">
+      <p class="eyebrow">A DIFFERENT KIND OF EVERYDAY</p>
+      <h2 id="closing-title">MAKE IT<br><em>YOURS.</em></h2>
+      <div style="display: flex; gap: 16px; flex-wrap: wrap; justify-content: center;">
+        <a class="button-light" href="#bespoke">Design Bespoke Piece ↗</a>
+        <a class="button-dark" href="#products">Shop All Essentials ↗</a>
+      </div>
+      <div class="closing-watermark" aria-hidden="true">VENMO</div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <a class="footer-brand" href="#top">VENMO®</a>
+    <span>PREMIUM UNISEX BELTS &amp; WALLETS • RADICAL PROVENANCE</span>
+    <a href="#top">BACK TO TOP ↑</a>
+    <small>© 2026 VENMO. HANDCRAFTED UNISEX LEATHER ESSENTIALS. ALL RIGHTS RESERVED.</small>
+  </footer>
+
+  <!-- SHOPPING BAG DRAWER -->
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-title" aria-hidden="true" tabindex="-1">
+    <div class="drawer-header">
+      <div>
+        <span>YOUR EDIT</span>
+        <h2 id="cart-title">Shopping bag</h2>
+      </div>
+      <button class="drawer-close" id="drawer-close-btn" type="button" aria-label="Close shopping bag">×</button>
+    </div>
+    
+    <div class="cart-items" id="cart-items">
+      <!-- Items dynamically injected -->
+    </div>
+    
+    <div class="drawer-footer">
+      <div class="subtotal">
+        <span>Estimated subtotal</span>
+        <strong id="cart-subtotal">₦0</strong>
+      </div>
+      <p>Bespoke pieces are hand-crafted to order in our atelier. Allow 7–10 days for precision finishing.</p>
+      <button class="checkout-button" disabled>Secure Checkout Coming Soon</button>
+    </div>
+  </aside>
+
+  <!-- PRODUCT QUICK VIEW MODAL -->
+  <div class="modal-backdrop" id="modal-backdrop" hidden></div>
+  <div class="modal-dialog" id="product-modal" role="dialog" aria-modal="true" aria-labelledby="modal-product-title" aria-hidden="true" tabindex="-1">
+    <button class="modal-close" id="modal-close-btn" type="button" aria-label="Close product quick view">×</button>
+    <div class="modal-content-grid">
+      <div class="modal-photo">
+        <img id="modal-product-img" src="" alt="">
+      </div>
+      <div class="modal-info">
+        <p class="eyebrow dark" id="modal-product-tag">BELT / VENMO</p>
+        <h3 id="modal-product-title">Product Title</h3>
+        <p id="modal-product-desc">Product description goes here.</p>
+        <strong id="modal-product-price" style="font: 800 22px 'Manrope'; color: #111;">₦0</strong>
+        
+        <div class="modal-meta-list">
+          <div class="modal-meta-item">
+            <small>Leather Origin</small>
+            <strong id="modal-meta-leather">Tuscan Buttero Veg-Tan</strong>
+          </div>
+          <div class="modal-meta-item">
+            <small>Hardware</small>
+            <strong id="modal-meta-hardware">Solid Brass / Palladium</strong>
+          </div>
+          <div class="modal-meta-item">
+            <small>Stitching</small>
+            <strong id="modal-meta-stitch">8 SPI Hand Saddle Stitch</strong>
+          </div>
+          <div class="modal-meta-item">
+            <small>Edge Finish</small>
+            <strong id="modal-meta-edge">Beeswax Hand Burnished</strong>
+          </div>
+        </div>
+
+        <button type="button" class="button-dark" id="modal-add-to-bag" style="margin-top: 10px; width: 100%;">
+          Add Piece to Bag <span>↗</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
